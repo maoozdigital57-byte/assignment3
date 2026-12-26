@@ -1,0 +1,312 @@
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+
+.assignment-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.due-date {
+    text-align: center;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #e67e22;
+    text-decoration: none;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+.sub-section-title {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Row Styling */
+.row1 {
+    height: 33px;
+    background: linear-gradient(to right, red 50%, blue 50%);
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.row2 {
+    height: 33px;
+    background: linear-gradient(to right, green 96%, blue 4%);
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.row3 {
+    display: flex;
+    height: 33px;
+    background-color: green;
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.reds {
+    width: 44px;
+    background-color: red;
+}
+
+.greens {
+    flex: 1;
+    background-color: green;
+}
+
+.blues {
+    width: 44px;
+    background-color: blue;
+}
+
+.row4 {
+    background-color: green;
+    height: 33px;
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.row5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 33px;
+    background-color: green;
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.child {
+    height: 25px;
+    width: 35px;
+    background-color: red;
+}
+
+.row6 {
+    background-color: green;
+    height: 33px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.c1 {
+    background-color: red;
+    width: 44px;
+}
+
+.row7 {
+    display: flex;
+    height: 33px;
+    background-color: green;
+    margin-bottom: 15px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.c2 {
+    width: 44px;
+    background-color: orange;
+}
+
+.c3 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: green;
+}
+
+.c4 {
+    height: 20px;
+    width: 100%;
+    background-color: blue;
+}
+
+.row8 {
+    height: 33px;
+    background-color: green;
+    display: flex;
+        margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 15px;
+}
+
+.ch1, .ch2, .ch3, .ch4, .ch5 {
+    height: 33px;
+    width: 40px;
+    background-color: #ffc800;
+    margin-right: 2px;
+}
+
+.op {
+    background: linear-gradient(135deg, rgb(219, 202, 7), rgb(136, 243, 6));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-size: 32px;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Styles for 'ro' prefix classes */
+.ro1 {
+    background: linear-gradient(to right, red 50%, blue 50%);
+    height: 33px;
+    margin-bottom: 10px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ro2 {
+    background: linear-gradient(to right, green 88%, blue 12%);
+    height: 33px;
+    margin-bottom: 10px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ro3, .ro4, .ro5, .ro6, .ro7, .ro8, .ro9 {
+    height: 33px;
+    background-color: green;
+    margin-bottom: 10px;
+        margin-left: 20px;
+    margin-right: 20px;
+}
+
+code {
+    background-color: #f4f4f4;
+    padding: 2px 4px;
+    border-radius: 4px;
+    color: #e74c3c;
+}
+.examples1{
+max-width: 400px;
+background-color: #f4f4f4;
+border-bottom: #333;
+}
+.examples0{
+    background-color: #f4f4f4;
+    border-bottom: #333;
+    margin-bottom: 20px;
+}
+.example2{
+    background-color: #f4f4f4;
+    border-bottom: #333;
+    margin-bottom: 20px;
+
+}
+.d{
+        background-color: #f4f4f4;
+    padding: 2px 4px;
+    border-radius: 4px;
+    color: #e74c3c;
+}
+.di{
+    display: inline;
+    color: white;
+    background-color: #e74c3c;
+    height: fit-content;
+    width: fit-content;
+}
+.do{
+    display: inline;
+    color: white;
+    background-color: blue;
+    height: fit-content;
+    width: fit-content;
+}
+.de{
+    display: inline;
+    color: white;
+    background-color: orange;
+    height: fit-content;
+    width: fit-content;
+}
+.foot{
+    height: 300px;
+    background-color: #5e5353c0;
+    width: 999px;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.foot {
+    width: 100%;
+    height: 55px;
+    background-color: #59636f;
+    text-align: center;
+    color: white;
+    padding-top: 8px;
+    box-sizing: border-box;
+}
+
+.foot p {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.foot a {
+    color: #d69b54;
+    font-size: 12px;
+    text-decoration: none;
+}
